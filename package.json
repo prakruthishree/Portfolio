@@ -1,0 +1,8 @@
+{
+  "name": "personal-portfolio",
+  "version": "1.0.0",
+  "description": "Vanilla HTML/CSS/JS Portfolio",
+  "scripts": {
+    "dev": "npx -y live-server"
+  }
+}
